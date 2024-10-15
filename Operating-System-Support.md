@@ -3,7 +3,11 @@ Currently FocusFrame only supports Windows, this is due to the fact that I mostl
 ## Supported Operating Systems
 
 - Windows 11 (tested)
-- Windows 10 (untested, but should work)
+- Windows 10 (untested)
+- Windows 8 (untested, but should work) \*
+- Windows 7 (untested, but in theory, should work) \*
+
+\* Please note: while Windows 8 and 7 should work the main focus for development is currently on Windows 10 and Windows 11 because these two make up almost 96% of steam users (as of September 2024).
 
 ## What issues are currently blocking Support for different operating systems?
 

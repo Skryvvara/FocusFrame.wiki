@@ -1,5 +1,10 @@
 Currently FocusFrame only supports Windows, this is due to the fact that I mostly play games on windows and need this tool for gaming, therefore I developed the first version for windows. But with the rise of linux for gaming I would like to support different operating systems in the future but this takes time and some brain power to do as there are currently some issues that need sorting out.
 
+## Supported Operating Systems
+
+- Windows 11 (tested)
+- Windows 10 (untested, but should work)
+
 ## What issues are currently blocking Support for different operating systems?
 
 ### The existing codebase

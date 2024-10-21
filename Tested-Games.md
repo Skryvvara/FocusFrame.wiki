@@ -8,6 +8,7 @@ Note that these games were tested with [this state](https://github.com/Skryvvara
 - Death must Die
 - Hades
 - Hollow Knight
+- Metaphor: ReFantazio
 
 ## Testes Games that do NOT work
 

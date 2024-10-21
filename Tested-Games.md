@@ -1,15 +1,17 @@
-Here you can find a list of games that were tested and are working with FocusFrame.
+## Disclaimer
 
-Note that these games were tested with [this state](https://github.com/Skryvvara/FocusFrame/commit/0dcac0c2fff408c88256601f9a218a737242e7d1) from the 14th October 2024 which is an unstable version. This list should later be updated with the proper version the game has been tested with. E.g. `Baldurs Gate 3 [v1.3.1]`.
+In theory, most applications and games should work with FocusFrame, the below only shows the games we have tested specifically and know for sure wether they work or not. If your program is not on this list, it doesn't mean that it doesn't work. It just hasn't been tested yet.
 
-## Tested Games that do work
+The version behind the game indicated the last used FocusFrame version.
 
-- Baldurs Gate 3
-- Death must Die
-- Hades
-- Hollow Knight
-- Metaphor: ReFantazio
+## Tested applications that do work
 
-## Testes Games that do NOT work
+- Baldurs Gate 3 [v0.0.1-dev]
+- Death must Die [v0.0.1-dev]
+- Hades [v0.0.1-dev]
+- Hollow Knight [v0.0.1-dev]
+- Metaphor: ReFantazio [v0.0.1-dev]
 
-- Starfield
+## Tested applications that do NOT work
+
+- Starfield [v0.0.1-dev]

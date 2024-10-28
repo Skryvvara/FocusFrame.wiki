@@ -6,11 +6,16 @@ The version behind the game indicated the last used FocusFrame version.
 
 ## Tested applications that do work
 
-- Baldurs Gate 3 [v0.0.1-dev]
-- Death must Die [v0.0.1-dev]
-- Hades [v0.0.1-dev]
-- Hollow Knight [v0.0.1-dev]
-- Metaphor: ReFantazio [v0.0.1-dev]
+- Baldurs Gate 3 [v0.1.1]
+- Death must Die [v0.1.1]
+- Hades [v0.1.1]
+- Hollow Knight [v0.1.1]
+- Metaphor: ReFantazio [v0.1.1]
+- Drova - Forsaken Kin [v0.1.1]
+
+## Tested application that do work partially
+
+- Dredge [v0.1.1] (Resolution changes from 2560x1440 to 5120x1440 cutting of content at the bottom, working on a fix)
 
 ## Tested applications that do NOT work
 

@@ -10,14 +10,18 @@ The layout is as followed:
 
 ## Tested applications that do work
 
-- Baldurs Gate 3 [v0.1.1]
+- Baldurs Gate 3 [v0.2.0]
 - Death must Die [v0.1.1]
+- Dragon Age: Origins [v0.2.0]
 - Dredge [v0.2.0] (Known issue fixed with v0.2.0: [#47](https://github.com/Skryvvara/FocusFrame/issues/47))
-- Drova - Forsaken Kin [v0.1.1]
+- Drova - Forsaken Kin [v0.2.0]
 - Hades [v0.1.1]
 - Hollow Knight [v0.1.1]
 - Metaphor: ReFantazio [v0.2.0]
+- Persona 3: Portable [v0.2.0]
 - Persona 3: Reload [v0.2.0]
+- Persona 4: Golden [v0.2.0]
+- Persona 5: Royal [v0.2.0]
 
 ## Tested application that do work partially
 

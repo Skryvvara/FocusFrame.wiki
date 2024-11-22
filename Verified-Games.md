@@ -22,6 +22,7 @@ The layout is as followed:
 - Persona 3: Reload [v0.2.0]
 - Persona 4: Golden [v0.2.0]
 - Persona 5: Royal [v0.2.0]
+- S.T.A.L.K.E.R. 2: Heart of Chornobyl [v0.2.0]
 
 ## Tested application that do work partially
 

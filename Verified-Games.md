@@ -11,6 +11,7 @@ The layout is as followed:
 ## Tested applications that do work
 
 - Baldurs Gate 3 [v0.2.0]
+- Binding of Isaac: Rebirth [v0.2.0]
 - Death must Die [v0.1.1]
 - Dragon Age: Origins [v0.2.0]
 - Dredge [v0.2.0] (Known issue fixed with v0.2.0: [#47](https://github.com/Skryvvara/FocusFrame/issues/47))
@@ -22,6 +23,7 @@ The layout is as followed:
 - Persona 3: Reload [v0.2.0]
 - Persona 4: Golden [v0.2.0]
 - Persona 5: Royal [v0.2.0]
+- Warhammer 40,000: Darktide [v0.2.0]
 - Risen [v0.2.0]
 - S.T.A.L.K.E.R. 2: Heart of Chornobyl [v0.2.0]
 

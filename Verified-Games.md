@@ -14,6 +14,7 @@ The layout is as followed:
 - Binding of Isaac: Rebirth [v0.2.0]
 - Death must Die [v0.1.1]
 - Dragon Age: Origins [v0.2.0]
+- Dragon Quest III: HD-2D Remake [v0.2.0]
 - Dredge [v0.2.0] (Known issue fixed with v0.2.0: [#47](https://github.com/Skryvvara/FocusFrame/issues/47))
 - Drova - Forsaken Kin [v0.2.0]
 - Hades [v0.1.1]

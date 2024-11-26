@@ -13,6 +13,7 @@ The layout is as followed:
 - Baldurs Gate 3 [v0.2.0]
 - Binding of Isaac: Rebirth [v0.2.0]
 - Death must Die [v0.1.1]
+- Dark Souls: Remastered [v0.2.0]
 - Dragon Age: Origins [v0.2.0]
 - Dragon Quest Builders 2 [v0.2.0]
 - Dragon Quest III: HD-2D Remake [v0.2.0]

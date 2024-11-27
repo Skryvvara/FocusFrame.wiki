@@ -32,7 +32,7 @@ The layout is as followed:
 
 ## Tested application that do work partially
 
-- 20 Minutes till Dawn
+- 20 Minutes till Dawn [v0.2.0]
 
 ## Tested applications that do NOT work
 

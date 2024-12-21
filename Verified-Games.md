@@ -10,30 +10,31 @@ The layout is as followed:
 
 ## Tested applications that do work
 
-- Baldurs Gate 3 [v0.2.0]
-- Binding of Isaac: Rebirth [v0.2.0]
+- Baldurs Gate 3 [v0.3.0]
+- Binding of Isaac: Rebirth [v0.3.0]
 - Death must Die [v0.1.1]
-- Dark Souls: Remastered [v0.2.0]
-- Diluvian Ultra [v0.2.0]
-- Dragon Age: Origins [v0.2.0]
-- Dragon Quest Builders 2 [v0.2.0]
-- Dragon Quest III: HD-2D Remake [v0.2.0]
-- Dredge [v0.2.0] (Known issue fixed with v0.2.0: [#47](https://github.com/Skryvvara/FocusFrame/issues/47))
-- Drova - Forsaken Kin [v0.2.0]
-- Hades [v0.1.1]
-- Hollow Knight [v0.1.1]
-- Metaphor: ReFantazio [v0.2.0]
-- Persona 3: Portable [v0.2.0]
-- Persona 3: Reload [v0.2.0]
-- Persona 4: Golden [v0.2.0]
-- Persona 5: Royal [v0.2.0]
-- Warhammer 40,000: Darktide [v0.2.0]
-- Risen [v0.2.0]
-- S.T.A.L.K.E.R. 2: Heart of Chornobyl [v0.2.0]
+- Dark Souls: Remastered [v0.3.0]
+- Diluvian Ultra [v0.3.0]
+- Dragon Age: Origins [v0.3.0]
+- Dragon Quest Builders 2 [v0.3.0]
+- Dragon Quest III: HD-2D Remake [v0.3.0]
+- Dredge [v0.3.0] (Known issue fixed since v0.2.0: [#47](https://github.com/Skryvvara/FocusFrame/issues/47))
+- Drova - Forsaken Kin [v0.3.0]
+- Hades [v0.3.0]
+- Hollow Knight [v0.3.0]
+- Metaphor: ReFantazio [v0.3.0]
+- Persona 3: Portable [v0.3.0]
+- Persona 3: Reload [v0.3.0]
+- Persona 4: Golden [v0.3.0]
+- Persona 5: Royal [v0.3.0]
+- Warhammer 40,000: Darktide [v0.3.0]
+- Risen [v0.3.0]
+- S.T.A.L.K.E.R. 2: Heart of Chornobyl [v0.3.0]
+- Spyro Reignited Trilogy [v0.3.0]
 
 ## Tested application that do work partially
 
-- 20 Minutes till Dawn [v0.2.0]
+- 20 Minutes till Dawn [v0.3.0]
 
 ## Tested applications that do NOT work
 

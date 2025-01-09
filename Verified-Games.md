@@ -12,7 +12,8 @@ The layout is as followed:
 
 - Baldurs Gate 3 [v0.3.0]
 - Binding of Isaac: Rebirth [v0.3.0]
-- Death must Die [v0.1.1]
+- Crysis: Remastered [v0.3.0]
+- Death must Die [v0.3.0]
 - Dark Souls: Remastered [v0.3.0]
 - Diluvian Ultra [v0.3.0]
 - Dragon Age: Origins [v0.3.0]
@@ -28,6 +29,7 @@ The layout is as followed:
 - Persona 4: Golden [v0.3.0]
 - Persona 5: Royal [v0.3.0]
 - Warhammer 40,000: Darktide [v0.3.0]
+- Rainbow Six Siege [v0.3.0]
 - Risen [v0.3.0]
 - S.T.A.L.K.E.R. 2: Heart of Chornobyl [v0.3.0]
 - Spyro Reignited Trilogy [v0.3.0]

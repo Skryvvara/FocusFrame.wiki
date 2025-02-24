@@ -13,8 +13,9 @@ The layout is as followed:
 - Baldurs Gate 3 [v0.3.0]
 - Binding of Isaac: Rebirth [v0.3.0]
 - Crysis: Remastered [v0.3.0]
+- Cyberpunk 2077 [v0.3.1]
 - Death must Die [v0.3.0]
-- Dark Souls: Remastered [v0.3.0]
+- Dark Souls: Remastered [v0.3.1]
 - Diluvian Ultra [v0.3.0]
 - Dragon Age: Origins [v0.3.0]
 - Dragon Quest Builders 2 [v0.3.0]
@@ -37,6 +38,7 @@ The layout is as followed:
 ## Tested application that do work partially
 
 - 20 Minutes till Dawn [v0.3.0]
+- Grand Theft Auto: San Andreas Definitive Edition [v0.3.1]
 
 ## Tested applications that do NOT work
 

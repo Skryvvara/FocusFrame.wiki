@@ -12,6 +12,7 @@ The layout is as followed:
 
 - Baldurs Gate 3 [v0.3.0]
 - Binding of Isaac: Rebirth [v0.3.0]
+- Clair Obscur: Expedition 33 [v0.3.1]
 - Crysis: Remastered [v0.3.0]
 - Cyberpunk 2077 [v0.3.1]
 - Death must Die [v0.3.0]
@@ -37,6 +38,10 @@ The layout is as followed:
 - Risen [v0.3.0]
 - S.T.A.L.K.E.R. 2: Heart of Chornobyl [v0.3.0]
 - Spyro Reignited Trilogy [v0.3.0]
+- The Elder Scrolls IV: Oblivion [v0.3.1]
+- The Elder Scrolls IV: Oblivion: Remastered [v0.3.1]
+- The Elder Scrolls V: Skyrim [v0.3.1]
+- The Elder Scrolls V: Skyrim Special Edition [v0.3.1]
 
 ## Tested application that do work partially
 

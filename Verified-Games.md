@@ -42,6 +42,7 @@ The layout is as followed:
 - The Elder Scrolls IV: Oblivion: Remastered [v0.3.1]
 - The Elder Scrolls V: Skyrim [v0.3.1]
 - The Elder Scrolls V: Skyrim Special Edition [v0.3.1]
+- V Rising [v0.3.1]
 
 ## Tested application that do work partially
 

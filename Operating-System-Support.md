@@ -15,10 +15,15 @@ Currently FocusFrame only supports Windows, this is due to the fact that I mostl
 
 The codebase currently in place is highly dependant on `x/sys/windows` and `syscall` to do low level operations in windows. Firstly the code has to be refactored to move everything windows-only somewhere else so it can be excluded when compiling for linux/mac/bsd. Functions like MoveWindow should be os agnostic and work for everything, lower level packages related to the specific os should then do the heavy lifting.
 
-### Wayland or X
+### Linux
 
-This questions has to be answered before putting too much effort into a linux implementation. Do we support wayland? or x? or both? Supporting both would take a lot of time, effort and testing. With linux we could argue that wayland is the new standard and we only support wayland, but what about freeBSD (or bsd in general)? Maybe supporting X will be unavoidable for some time.
+Support for Linux is no longer planned as [gamescope](https://github.com/ValveSoftware/gamescope) proves to be the better solution for this purpose when running Linux.
+To use gamescope, install it with your distribution's package manager or compile it from source and then add the following to the launch options of your game or launch it via the command line:
+
+`gamescope -b --force-grab-cursor -W 2560 -H 1440 -- %command%`
+
+Gamescope has many benefits which are lacking from FocusFrame is therefore the recommended solution for Linux users.
 
 ### What about mac
 
-TBD
+Support currently isn't planned for macOS.
